@@ -1,2 +1,3 @@
 print(123)
-print(122)
+
+print(456)
